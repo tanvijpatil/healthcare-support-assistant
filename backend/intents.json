@@ -1,0 +1,116 @@
+{
+  "intents": [
+
+    {
+      "tag": "greeting",
+
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good evening",
+        "hii",
+        "heyy"
+      ],
+
+      "responses": [
+        "Hello! 👋 How can I help you today?",
+        "Hi there! Please describe your symptoms.",
+        "Welcome! How are you feeling today?"
+      ]
+    },
+
+    {
+      "tag": "health_tips",
+
+      "patterns": [
+        "health tips",
+        "how to stay healthy",
+        "healthy lifestyle",
+        "give me health advice",
+        "tips for good health",
+        "how can i stay fit"
+      ],
+
+      "responses": [
+        "💡 Drink enough water and maintain proper sleep.",
+        "🥗 Eat nutritious food and exercise regularly.",
+        "🏃 Maintain a healthy lifestyle and reduce stress."
+      ]
+    },
+
+    {
+      "tag": "gratitude",
+
+      "patterns": [
+        "thank you",
+        "thanks",
+        "thank you so much",
+        "appreciated",
+        "thanks a lot"
+      ],
+
+      "responses": [
+        "You're welcome! 😊",
+        "Glad I could help.",
+        "Take care and stay healthy!"
+      ]
+    },
+
+    {
+      "tag": "mental_health",
+
+      "patterns": [
+        "i feel stressed",
+        "i have anxiety",
+        "feeling depressed",
+        "mental stress",
+        "i feel anxious",
+        "i am feeling low"
+      ],
+
+      "responses": [
+        "I'm sorry you're feeling this way. Try to relax and take proper rest.",
+        "💙 Mental health is important. Consider speaking with someone you trust.",
+        "Try deep breathing, relaxation, and proper sleep."
+      ]
+    },
+
+    {
+      "tag": "appointment_help",
+
+      "patterns": [
+        "book appointment",
+        "consult doctor",
+        "need a doctor",
+        "doctor appointment",
+        "i want medical consultation"
+      ],
+
+      "responses": [
+        "Please consult a healthcare professional for proper medical advice.",
+        "🏥 I recommend visiting a nearby healthcare provider.",
+        "You should seek professional medical consultation."
+      ]
+    },
+
+    {
+      "tag": "goodbye",
+
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "take care"
+      ],
+
+      "responses": [
+        "Take care! 👋",
+        "Stay healthy and safe.",
+        "Goodbye! Wishing you good health."
+      ]
+    }
+
+  ]
+}       
